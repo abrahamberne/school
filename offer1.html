@@ -728,14 +728,12 @@
       
       <div class="video-wrapper">
         <iframe
-          src="about:blank"
+          src="https://www.youtube.com/embed/NSyW-bregk8"
           title="Présentation des formations Abraham Berne"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
           allowfullscreen
           loading="lazy"></iframe>
-        <div class="video-placeholder" aria-hidden="true">
-          Lecteur vidéo (16:9)<br>à intégrer ici
-        </div>
       </div>
 
       <div style="text-align: left;">
@@ -1010,15 +1008,6 @@
     } else {
       reveals.forEach(el => el.classList.add('is-visible'));
     }
-
-    document.querySelectorAll('.video-wrapper iframe').forEach(iframe => {
-      iframe.addEventListener('load', () => {
-        const placeholder = iframe.parentElement.querySelector('.video-placeholder');
-        if (placeholder && iframe.src && iframe.src !== 'about:blank') {
-          placeholder.style.display = 'none';
-        }
-      });
-    });
   });
 </script>
 </body>
